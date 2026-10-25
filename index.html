@@ -94,6 +94,8 @@ main, .nav, footer { position: relative; z-index: 2; }
 .hero h1 { font-weight: 800; font-size: clamp(3.6rem, 15.5vw, 16rem); line-height: .82; letter-spacing: -.055em; text-transform: uppercase; }
 .hero h1 .row { display: block; overflow: hidden; padding-bottom: .04em; }
 .hero h1 .ch { display: inline-block; }
+.hero h1 .word { display: inline-block; white-space: nowrap; }
+h1, h2, h3 { hyphens: none; overflow-wrap: normal; word-break: keep-all; }
 .hero h1 .row.two { color: transparent; -webkit-text-stroke: 1.5px var(--fg); }
 .hero h1 .row.two .p { color: var(--purple); -webkit-text-stroke: 0; }
 .hero .bottom { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.2rem; font-family: var(--mono); font-size: .78rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; flex-wrap: wrap; }
@@ -281,7 +283,7 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
 
   <section class="scene gut" id="work" data-shape="2">
     <div class="inner">
-      <div class="scene-head"><h2 class="split-title">Experi<span class="p">—</span><br>ence</h2><span class="count">(02) · 3 roles</span></div>
+      <div class="scene-head"><h2>Experience<span class="p">.</span></h2><span class="count">(02) · 3 roles</span></div>
       <div class="rows">
         <article class="xrow fade" data-cursor="hover">
           <span class="when">Jan – Feb 2026</span>
@@ -376,7 +378,7 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
 
   <section class="scene gut" id="education" data-shape="4">
     <div class="inner">
-      <div class="scene-head"><h2>Educa<span class="p">—</span><br>tion</h2><span class="count">(05)</span></div>
+      <div class="scene-head"><h2>Education<span class="p">.</span></h2><span class="count">(05)</span></div>
       <div class="edu-grid">
         <div>
           <div class="deg fade"><h3>M.Sc. Software Engineering</h3><div class="meta"><span>EPITA, Paris · distributed systems, software architecture, cloud, databases</span><span>2026 – 2028</span></div></div>
@@ -519,9 +521,15 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
     if (!hasGSAP) return;
     $$('.hero h1 .row').forEach(function (row) {
       var nodes = Array.prototype.slice.call(row.childNodes); row.innerHTML = '';
+      var word = null;
+      var newWord = function () { word = document.createElement('span'); word.className = 'word'; row.appendChild(word); };
+      newWord();
       nodes.forEach(function (n) {
-        if (n.nodeType === 3) n.textContent.split('').forEach(function (c) { var s = document.createElement('span'); s.className = 'ch'; s.innerHTML = c === ' ' ? '&nbsp;' : c; row.appendChild(s); });
-        else { n.classList.add('ch'); row.appendChild(n); }
+        if (n.nodeType === 3) n.textContent.split('').forEach(function (c) {
+          if (c === ' ') { row.appendChild(document.createTextNode(' ')); newWord(); return; }
+          var s = document.createElement('span'); s.className = 'ch'; s.textContent = c; word.appendChild(s);
+        });
+        else { n.classList.add('ch'); word.appendChild(n); }
       });
     });
     gsap.from('.hero h1 .ch', { yPercent: 110, rotate: 6, duration: 1.3, ease: 'expo.out', stagger: .035, delay: .05 });
