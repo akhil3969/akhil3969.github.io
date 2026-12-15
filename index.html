@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kona Sai Akhil</title>
-<meta name="description" content="Kona Sai Akhil — backend and full-stack software engineer, M.Sc. student at EPITA Paris, seeking a 6-month internship in France for 2027.">
+<meta name="description" content="Kona Sai Akhil — full-stack software engineer (Java, Spring Boot, React), M.Sc. Software Engineering student at EPITA Paris, available Feb 2027 for a 6-month end-of-studies internship.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -140,7 +140,7 @@ h1, h2, h3 { hyphens: none; overflow-wrap: normal; word-break: keep-all; }
 .plist:hover .prow { opacity: .35; }
 .plist .prow:hover { opacity: 1; padding-left: 1.5rem; }
 .prow .idx { font-family: var(--mono); font-size: .8rem; color: var(--purple-hi); }
-.prow h3 { font-weight: 800; font-size: clamp(2rem, 6vw, 5.4rem); line-height: .92; letter-spacing: -.05em; text-transform: uppercase; }
+.prow h3 { font-weight: 800; font-size: clamp(1.5rem, 6vw, 5.4rem); overflow-wrap: anywhere; line-height: .92; letter-spacing: -.05em; text-transform: uppercase; }
 .prow p { color: var(--muted); margin-top: .9rem; max-width: 40em; }
 .prow .tags { display: flex; flex-wrap: wrap; gap: .45rem; justify-content: flex-end; max-width: 16rem; }
 .tag { font-family: var(--mono); font-size: .72rem; padding: .3rem .65rem; border: 1px solid var(--line); border-radius: 999px; color: var(--fg); background: color-mix(in srgb, var(--bg) 70%, transparent); }
@@ -165,6 +165,9 @@ h1, h2, h3 { hyphens: none; overflow-wrap: normal; word-break: keep-all; }
 .score .row span:last-child { font-variant-numeric: tabular-nums; }
 .score .live { color: #ff6b8b; }
 .score .dim { color: var(--muted); font-size: .7rem; margin-top: .4rem; display: block; }
+.score .okc { color: var(--ok); font-size: .85rem; }
+.viz .json { margin: 0; color: var(--fg); font: inherit; font-size: .85rem; white-space: pre; }
+.prow .code-link { display: inline-block; margin-top: .9rem; font-family: var(--mono); font-size: .8rem; color: var(--purple-hi); border-bottom: 1px solid currentColor; }
 .hand { display: flex; gap: 1rem; align-items: center; }
 .hand svg { width: 5.5rem; height: auto; flex: none; }
 .hand .out { display: grid; gap: .35rem; color: var(--muted); }
@@ -256,10 +259,10 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
   <header class="hero gut" id="top" data-shape="0">
     <div class="inner" style="width:100%">
       <div class="top">
-        <div class="status" id="status" role="text" aria-label="GET /internship, 200 OK, available for a 2027 internship">
-          <span class="dot" aria-hidden="true"></span><span class="req" aria-hidden="true">GET /internship</span><span class="caret" aria-hidden="true"></span><span class="code" aria-hidden="true">200 OK</span><span class="tail" aria-hidden="true">· available 2027</span>
+        <div class="status" id="status" role="text" aria-label="GET /internship, 200 OK, available from February 2027">
+          <span class="dot" aria-hidden="true"></span><span class="req" aria-hidden="true">GET /internship</span><span class="caret" aria-hidden="true"></span><span class="code" aria-hidden="true">200 OK</span><span class="tail" aria-hidden="true">· available Feb 2027</span>
         </div>
-        <p class="role"><b>Backend &amp; full-stack engineer.</b> Java, Spring Boot and Salesforce. M.Sc. student at EPITA, Paris.</p>
+        <p class="role"><b>Full-stack software engineer.</b> Java, Spring Boot and React. M.Sc. Software Engineering student at EPITA, Paris.</p>
       </div>
       <h1 aria-label="Kona Sai Akhil">
         <span class="row one" aria-hidden="true">Kona Sai</span>
@@ -272,10 +275,10 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
   <section class="scene about gut" id="about" data-shape="1">
     <div class="inner">
       <div class="scene-head"><span class="label">About</span><span class="count">(01)</span></div>
-      <p class="big split">I take features from a <em>requirement</em> to <em>production.</em> At CION Cancer Clinics I shipped Apex, Lightning Web Components and fast SOQL for a healthcare CRM that clinical teams used every day.</p>
+      <p class="big split">I take features from a <em>requirement</em> to <em>production.</em> I spent 7 months as a full-stack developer on a healthcare CRM at CION Cancer Clinics, and I now build Java / Spring Boot + React, NestJS and AWS projects at EPITA.</p>
       <div class="cols">
-        <div class="fade"><b data-count="6">6</b><span>months shipping to production at CION Cancer Clinics</span></div>
-        <div class="fade"><b data-count="3">3</b><span>full-stack and AI projects, from inventory systems to sign language</span></div>
+        <div class="fade"><b data-count="7">7</b><span>months full-time, shipping to production at CION Cancer Clinics</span></div>
+        <div class="fade"><b data-count="4">4</b><span>projects on GitHub: Spring Boot + React, NestJS + PostgreSQL, AWS serverless</span></div>
         <div class="fade"><b data-count="4">4</b><span>languages: English, Telugu, Hindi and French in progress</span></div>
       </div>
     </div>
@@ -283,39 +286,18 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
 
   <section class="scene gut" id="work" data-shape="2">
     <div class="inner">
-      <div class="scene-head"><h2>Experience<span class="p">.</span></h2><span class="count">(02) · 3 roles</span></div>
+      <div class="scene-head"><h2>Experience<span class="p">.</span></h2><span class="count">(02)</span></div>
       <div class="rows">
         <article class="xrow fade" data-cursor="hover">
-          <span class="when">Jan – Feb 2026</span>
+          <span class="when">Sep 2025 – Mar 2026</span>
           <div>
-            <h3>Full Stack Developer</h3><span class="org">CION Cancer Clinics</span>
+            <h3>Full-Stack Developer</h3><span class="org">CIPHER Oncology (CION Cancer Clinics) · Hyderabad, India · Full-time</span>
             <ul>
-              <li>Developed and deployed Apex classes, Lightning Web Components and automation workflows to production independently.</li>
-              <li>Owned release management, metadata migration and deployments across sandbox and production with SFDX.</li>
-              <li>Designed and optimised SOQL queries and backend logic, improving response times on high-volume patient records.</li>
-              <li>Ran bulk data imports and exports with validation logic for large clinical datasets.</li>
-              <li>Gathered requirements from clinical stakeholders and shipped CRM enhancements end to end.</li>
-            </ul>
-          </div>
-          <span class="arrow" aria-hidden="true">→</span>
-        </article>
-        <article class="xrow fade" data-cursor="hover">
-          <span class="when">Sep – Dec 2025</span>
-          <div>
-            <h3>Full Stack Developer Intern</h3><span class="org">CION Cancer Clinics</span>
-            <ul>
-              <li>Built Apex classes, LWC components and custom objects for a healthcare CRM under senior review.</li>
-              <li>Supported sandbox deployments, data import/export, pre-release testing and debugging.</li>
-            </ul>
-          </div>
-          <span class="arrow" aria-hidden="true">→</span>
-        </article>
-        <article class="xrow fade" data-cursor="hover">
-          <span class="when">Dec 2024 – Jun 2025</span>
-          <div>
-            <h3>Java Full-Stack Trainee</h3><span class="org">10000 Coders</span>
-            <ul>
-              <li>Intensive training in Java, Spring Boot, JDBC and Servlets; built end-to-end applications with REST APIs and MySQL.</li>
+              <li>Gathered requirements from internal users and delivered Lightning Web Components (LWC) interfaces for a healthcare CRM.</li>
+              <li>Developed Apex business logic, custom objects and automation workflows; optimised queries to cut response times.</li>
+              <li>Configured profiles, roles and permission sets for secure access control.</li>
+              <li>Set up data-quality controls on clinical datasets: bulk imports and exports governed by validation rules.</li>
+              <li>Managed releases and metadata migration from sandbox to production with SFDX; tested and debugged changes before release.</li>
             </ul>
           </div>
           <span class="arrow" aria-hidden="true">→</span>
@@ -326,34 +308,47 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
 
   <section class="scene gut" id="projects" data-shape="3">
     <div class="inner">
-      <div class="scene-head"><h2>Selected<br><span class="p">work</span></h2><span class="count">(03) · 3 projects</span></div>
+      <div class="scene-head"><h2>Selected<br><span class="p">work</span></h2><span class="count">(03) · 4 projects</span></div>
       <div class="plist" id="plist">
         <article class="prow fade" data-viz="0" data-cursor="view">
           <span class="idx">P/01</span>
           <div>
-            <h3>Pharmacy Inventory</h3>
-            <p>Full-stack system tracking medicines, stock levels and suppliers, with REST CRUD APIs and an optimised relational schema.</p>
+            <h3>Accommodation Finder</h3>
+            <p>Student-housing platform: filtered search, booking workflow with date-overlap detection, and real-time chat and updates. Three roles (tenant, landlord, admin) enforced at URL and method level with JWT, BCrypt and rate limiting. Admin back office with KPI charts and an audit log, in-app and email notifications, GDPR export and erasure.</p>
+            <a class="code-link" href="https://github.com/akhil3969/accommodation-finder" target="_blank" rel="noopener" data-cursor="hover">View code on GitHub ↗</a>
             <div class="inline-viz"></div>
           </div>
-          <div class="tags"><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">REST</span><span class="tag">JavaScript</span></div>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">MySQL</span><span class="tag">React</span><span class="tag">WebSocket</span></div>
         </article>
         <article class="prow fade" data-viz="1" data-cursor="view">
           <span class="idx">P/02</span>
           <div>
-            <h3>Live Cricket Score</h3>
-            <p>Real-time score tracker with user authentication, match filtering and player statistics. I designed the system architecture and data layer.</p>
+            <h3>Students API</h3>
+            <p>REST API with a role guard, validation pipes, exception filters, middleware and database migrations. Joi config validation, Swagger docs and PostgreSQL in Docker Compose.</p>
+            <a class="code-link" href="https://github.com/akhil3969/nest-students" target="_blank" rel="noopener" data-cursor="hover">View code on GitHub ↗</a>
             <div class="inline-viz"></div>
           </div>
-          <div class="tags"><span class="tag">MongoDB</span><span class="tag">Auth</span><span class="tag">Web stack</span></div>
+          <div class="tags"><span class="tag">NestJS</span><span class="tag">TypeScript</span><span class="tag">TypeORM</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
         </article>
         <article class="prow fade" data-viz="2" data-cursor="view">
           <span class="idx">P/03</span>
           <div>
-            <h3>Sign &amp; Gesture AI</h3>
-            <p>Deep-learning gesture classifier for sign language, built to make human–computer interaction more accessible.</p>
+            <h3>CampusPulse</h3>
+            <p>Serverless campus event-monitoring app (EPITA cloud computing): Lambda handlers with event-rule validation and unit tests, plus a simulator that writes normal and abnormal readings into DynamoDB. Credentials come from SSM Parameter Store, never hard-coded.</p>
+            <a class="code-link" href="https://github.com/akhil3969/cloud-computing" target="_blank" rel="noopener" data-cursor="hover">View code on GitHub ↗</a>
             <div class="inline-viz"></div>
           </div>
-          <div class="tags"><span class="tag">TensorFlow</span><span class="tag">OpenCV</span><span class="tag">Python</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SSM</span></div>
+        </article>
+        <article class="prow fade" data-viz="3" data-cursor="view">
+          <span class="idx">P/04</span>
+          <div>
+            <h3>Pharmacy Inventory</h3>
+            <p>Full-stack app tracking medicine batches, expiry dates and stock across pharmacies, with a validated CRUD REST API and a relational schema.</p>
+            <a class="code-link" href="https://github.com/akhil3969/pharmacy-management-system" target="_blank" rel="noopener" data-cursor="hover">View code on GitHub ↗</a>
+            <div class="inline-viz"></div>
+          </div>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">MySQL</span></div>
         </article>
       </div>
     </div>
@@ -362,16 +357,16 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
   <section class="scene skills" id="skills" data-shape="4">
     <div class="inner gut"><div class="scene-head"><span class="label">Stack</span><span class="count">(04)</span></div></div>
     <div class="marq" aria-hidden="true">
-      <div class="track" id="t1"><span>Java</span><span>Spring Boot</span><span>Apex</span><span>LWC</span><span>REST APIs</span><span>SOQL</span><span>Java</span><span>Spring Boot</span><span>Apex</span><span>LWC</span><span>REST APIs</span><span>SOQL</span></div>
-      <div class="track outline" id="t2"><span>React</span><span>MongoDB</span><span>MySQL</span><span>Python</span><span>Azure</span><span>Git</span><span>React</span><span>MongoDB</span><span>MySQL</span><span>Python</span><span>Azure</span><span>Git</span></div>
+      <div class="track" id="t1"><span>Java</span><span>Spring Boot</span><span>React</span><span>REST APIs</span><span>MySQL</span><span>Docker</span><span>Java</span><span>Spring Boot</span><span>React</span><span>REST APIs</span><span>MySQL</span><span>Docker</span></div>
+      <div class="track outline" id="t2"><span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>AWS</span><span>Apex</span><span>LWC</span><span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>AWS</span><span>Apex</span><span>LWC</span></div>
     </div>
     <div class="inner gut">
       <div class="sk-grid">
-        <div class="sk fade"><h3>Languages</h3><p>Java, Apex, Python, JavaScript, SQL</p></div>
-        <div class="sk fade"><h3>Backend</h3><p>Spring Boot, REST APIs, JDBC, Servlets, JSP</p></div>
-        <div class="sk fade"><h3>Frontend</h3><p>React, Lightning Web Components, HTML, CSS</p></div>
-        <div class="sk fade"><h3>Data</h3><p>MySQL, MongoDB, SOQL, schema design, query optimisation</p></div>
-        <div class="sk fade"><h3>Tools &amp; Cloud</h3><p>Git, GitHub, SFDX, Azure fundamentals, Eclipse, VS Code</p></div>
+        <div class="sk fade"><h3>Languages</h3><p>Java, TypeScript, JavaScript, Python, SQL, Apex</p></div>
+        <div class="sk fade"><h3>Back-end</h3><p>Spring Boot, Spring Security (JWT), JPA, NestJS, TypeORM, REST APIs, OpenAPI / Swagger, WebSocket</p></div>
+        <div class="sk fade"><h3>Front-end</h3><p>React, Lightning Web Components, HTML, CSS</p></div>
+        <div class="sk fade"><h3>Data</h3><p>MySQL, PostgreSQL, MongoDB, DynamoDB, data-quality validation, bulk import/export</p></div>
+        <div class="sk fade"><h3>DevOps &amp; Cloud</h3><p>Git, GitHub Actions, Docker / Docker Compose, SFDX deployments, AWS (Lambda, DynamoDB, SSM), Azure</p></div>
       </div>
     </div>
   </section>
@@ -381,8 +376,9 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
       <div class="scene-head"><h2>Education<span class="p">.</span></h2><span class="count">(05)</span></div>
       <div class="edu-grid">
         <div>
-          <div class="deg fade"><h3>M.Sc. Software Engineering</h3><div class="meta"><span>EPITA, Paris · distributed systems, software architecture, cloud, databases</span><span>2026 – 2028</span></div></div>
+          <div class="deg fade"><h3>M.Sc. Software Engineering</h3><div class="meta"><span>EPITA, Paris · distributed systems, software architecture, cloud, databases</span><span>2026 – 2027</span></div></div>
           <div class="deg fade"><h3>B.Tech, Computer Science Engineering (AI)</h3><div class="meta"><span>Parul University, India · CGPA 7.2 / 10</span><span>2020 – 2024</span></div></div>
+          <div class="deg fade"><h3>Intensive Full-Stack Development Bootcamp</h3><div class="meta"><span>10000 Coders, India · Java, Spring Boot, REST APIs, MySQL</span><span>Dec 2024 – Jun 2025</span></div></div>
         </div>
         <div class="side fade">
           <h4>Certifications</h4>
@@ -397,7 +393,7 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
             <li><span>English</span><span>Fluent</span></li>
             <li><span>Telugu</span><span>Native</span></li>
             <li><span>Hindi</span><span>Conversational</span></li>
-            <li><span>French</span><span>Intermediate</span></li>
+            <li><span>French</span><span>Basic (learning)</span></li>
           </ul>
         </div>
       </div>
@@ -408,12 +404,12 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
     <div class="inner">
       <span class="label">Contact · (06)</span>
       <h2 style="margin-top:1.5rem">Let’s<br><span class="o">build</span><span class="p">.</span></h2>
-      <p class="lead">Looking for a 6-month paid internship (stage) in Paris from 2027: backend, full-stack or cloud.</p>
+      <p class="lead">Looking for a 6-month end-of-studies software engineering internship (stage) from February 2027: full-stack Java / React, back-end or web. Based in Paris, open to relocation in France and Europe.</p>
       <div class="magnet-wrap"><button class="magnet" id="magnet" type="button" data-cursor="hover"><span>Copy my email</span></button></div>
-      <div class="email-line" id="email">akhilkona9966@gmail.com</div>
+      <div class="email-line" id="email">konasaiakhil@gmail.com</div>
       <span class="copied" id="copied" aria-live="polite"></span>
       <div class="socials">
-        <a href="https://linkedin.com/in/konasaiakhil" target="_blank" rel="noopener" data-cursor="hover">LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/sai-akhil-kona-2674931ba/" target="_blank" rel="noopener" data-cursor="hover">LinkedIn ↗</a>
         <a href="https://github.com/akhil3969" target="_blank" rel="noopener" data-cursor="hover">GitHub ↗</a>
       </div>
     </div>
@@ -425,30 +421,36 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
 <!-- floating project preview (desktop) -->
 <div class="preview" id="preview" aria-hidden="true">
   <div class="viz show" data-v="0">
-    <div class="vt"><span>inventory / stock</span><span>GET 200</span></div>
+    <div class="vt"><span>bookings / new</span><span>example data</span></div>
+    <div class="score">
+      <div class="row"><span>Studio · Paris 13e</span><span>€720</span></div>
+      <div class="row"><span>12 Feb → 30 Jun</span><span class="okc">no overlap ✓</span></div>
+      <div class="row"><span>Landlord chat</span><span class="live">● live</span></div>
+      <span class="dim">role: TENANT · JWT valid</span>
+    </div>
+  </div>
+  <div class="viz" data-v="1">
+    <div class="vt"><span>GET /students</span><span>200 OK</span></div>
+    <pre class="json">[{ "id": 1,
+   "name": "Ada",
+   "program": "SE" }]</pre>
+  </div>
+  <div class="viz" data-v="2">
+    <div class="vt"><span>events / readings</span><span>example data</span></div>
+    <div class="stock">
+      <div><span>Hall A</span><span class="bar"><i style="--v:42%"></i></span><b>42</b></div>
+      <div><span>Library</span><span class="bar"><i style="--v:65%"></i></span><b>65</b></div>
+      <div class="low"><span>Lab 3</span><span class="bar"><i style="--v:96%"></i></span><b>96</b></div>
+      <div><span>Cafeteria</span><span class="bar"><i style="--v:31%"></i></span><b>31</b></div>
+    </div>
+  </div>
+  <div class="viz" data-v="3">
+    <div class="vt"><span>inventory / stock</span><span>example data</span></div>
     <div class="stock">
       <div><span>Paracetamol</span><span class="bar"><i style="--v:82%"></i></span><b>820</b></div>
       <div><span>Amoxicillin</span><span class="bar"><i style="--v:54%"></i></span><b>540</b></div>
       <div class="low"><span>Insulin</span><span class="bar"><i style="--v:12%"></i></span><b>12</b></div>
       <div><span>Ibuprofen</span><span class="bar"><i style="--v:67%"></i></span><b>670</b></div>
-    </div>
-  </div>
-  <div class="viz" data-v="1">
-    <div class="vt"><span class="live">● live</span><span>example data</span></div>
-    <div class="score">
-      <div class="row"><span>Team A</span><span class="runs">186/4</span></div>
-      <div class="row"><span>Team B</span><span>142/7</span></div>
-      <span class="dim">overs <span class="overs">18.2</span></span>
-    </div>
-  </div>
-  <div class="viz" data-v="2">
-    <div class="vt"><span>model / predict</span><span>example</span></div>
-    <div class="hand">
-      <svg viewBox="0 0 100 120" fill="none" aria-hidden="true">
-        <g stroke="#9047ff" stroke-width="2" stroke-linecap="round"><path d="M50 112 L50 80 M50 80 L30 70 L18 52 L12 38 M50 80 L40 50 L38 26 L37 10 M50 80 L52 48 L54 22 L55 6 M50 80 L62 52 L68 30 L71 16 M50 80 L72 62 L82 50 L88 40"/></g>
-        <g fill="#f2f0f7"><circle cx="50" cy="112" r="3.5"/><circle cx="50" cy="80" r="3.5"/><circle cx="30" cy="70" r="3"/><circle cx="18" cy="52" r="3"/><circle cx="12" cy="38" r="3"/><circle cx="40" cy="50" r="3"/><circle cx="38" cy="26" r="3"/><circle cx="37" cy="10" r="3"/><circle cx="52" cy="48" r="3"/><circle cx="54" cy="22" r="3"/><circle cx="55" cy="6" r="3"/><circle cx="62" cy="52" r="3"/><circle cx="68" cy="30" r="3"/><circle cx="71" cy="16" r="3"/><circle cx="72" cy="62" r="3"/><circle cx="82" cy="50" r="3"/><circle cx="88" cy="40" r="3"/></g>
-      </svg>
-      <div class="out"><span>prediction</span><b>“Hello”</b><span class="conf"><i></i></span><span>confidence 0.94</span></div>
     </div>
   </div>
 </div>
@@ -473,7 +475,7 @@ footer .inner { display: flex; justify-content: space-between; gap: .5rem; flex-
   function copyEmail() {
     var msg = $('#copied');
     var sel = function () { var r = document.createRange(); r.selectNodeContents($('#email')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); msg.textContent = 'Email selected · press Ctrl/Cmd + C'; };
-    try { navigator.clipboard.writeText('akhilkona9966@gmail.com').then(function () { msg.textContent = '201 Created · email copied'; }, sel); } catch (e) { sel(); }
+    try { navigator.clipboard.writeText('konasaiakhil@gmail.com').then(function () { msg.textContent = '201 Created · email copied'; }, sel); } catch (e) { sel(); }
     setTimeout(function () { msg.textContent = ''; }, 2600);
   }
   $('#magnet').addEventListener('click', copyEmail);
